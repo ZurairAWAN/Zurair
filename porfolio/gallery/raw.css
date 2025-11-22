@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body {
+        background: black;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* height: 100vh; */
+
+
+/* MAIN SECTION */
+.main{
+    display: block;
+    
+}
+        /* TO MOVE TEXT */
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* height: 100vh; */
+            overflow: hidden;
+        }
+
+        .prim-headingr {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            position: absolute;
+            overflow: hidden;
+        }
+
+        .prim-heading{
+            font-size: 24px;
+            font-weight: bold;
+            white-space: nowrap;
+            border-right: 2px solid white;
+            overflow: hidden;
+            width: 0;
+            animation: typing 6s steps(20, end) infinite, moveText 10s linear infinite;
+            position: relative;
+        }
+
+        @keyframes typing {
+            0% { width: 0; }
+            50% { width: 18ch; } /* Adjust text length */
+            100% { width: 0; }
+        }
+
+        @keyframes moveText {
+            from { left: 100%; }
+            to { left: -100%; }
+        }

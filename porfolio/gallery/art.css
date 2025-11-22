@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    font-family:'Times New Roman', Times, serif;
+    /* display: block; */
+
+}
+.main{
+    background-color: #F5F5F5;
+    color: #222;
+    width: 100%;
+    height: 4rem;
+}
+.header{
+    display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 3.5rem;
+            position: absolute;
+            overflow: hidden;
+}
+.prim-heading{
+            font-weight: bold;
+            font-size: 3rem;
+            white-space: nowrap;
+            border-right: 2px solid white;
+            overflow: hidden;
+            width: 0;
+            animation: typing 6.5s steps(20, end) infinite, moveText 10s linear infinite;
+            position: relative;
+}
+@keyframes typing {
+    0% { width: 0; }
+    50% { width: 19ch; } /* Adjust text length */
+    100% { width: 0; }
+}
+
+/* @keyframes moveText {
+    from { right: 40%; }
+    to { right: -40%; }
+} */
+.gallery{
+    background-color: #87CEEB;
+    color: #1C1C1C;
+    height: 100%;
+    text-align: center;
+    padding-top:0.1rem ;
+}
+.art{
+    display: block;
+    padding: 1.2rem;
+
+}
+h2{
+    font-size: 2rem;
+    /* margin-left: 5rem; */
+}
+/* li{
+    
+} */
+a{
+    font-size: 1.2rem;
+    color: #001F3F;
+    /* padding-left: 10rem; */
+    display: inline-block;
+    text-decoration: none;
+    
+}
+a:hover{
+    color: #6256cb;
+    text-decoration: underline;
+    transition-duration: 1s;
+}
+@media(max-width:34rem){
+    .prim-heading{
+        font-size: 1.5rem;
+    }
+    h2{
+        font-size: 1.2rem;
+    }
+    a{
+        font-size: 0.5rem   ;
+    }
+}

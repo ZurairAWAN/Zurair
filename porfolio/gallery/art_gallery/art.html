@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Glow Button</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100rem;
+            background: #111;
+        }
+        .neon-button {
+            padding: 15px 30px;
+            border: 2px solid cyan;
+            color: cyan;
+            font-size: 15px;
+            text-transform: uppercase;
+            background: transparent;
+            cursor: pointer;
+            box-shadow: 0 0 10px cyan;
+            transition: 0.3s;
+        }
+        .neon-button:hover {
+            background: cyan;
+            color: #111;
+            box-shadow: 0 0 15px cyan;
+        }
+    </style>
+</head>
+<body>
+    <button class="neon-button">Click Me</button>
+</body>
+</html>
